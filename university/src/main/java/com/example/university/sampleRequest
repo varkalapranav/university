@@ -1,0 +1,14 @@
+{
+  "student": {
+    "name": "Alice Johnson"
+  },
+  "enrollment": {
+    "grade": "A",
+    "course": {
+      "title": "Intro to Programming",
+      "instructor": {
+        "name": "Dr. Alan Turing"
+      }
+    }
+  }
+}
